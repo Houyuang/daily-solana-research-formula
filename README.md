@@ -1,9 +1,9 @@
 # The Daily Solana Research Formula
+[![make.fun · u-cukimbekk-the-daily-solana-research-formula-6210d10f](https://make.fun/badge/u-cukimbekk-the-daily-solana-research-formula-6210d10f.svg)](https://make.fun/bounty/u-cukimbekk-the-daily-solana-research-formula-6210d10f?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-the-daily-solana-research-formula-6210d10f)
+[![rank](https://make.fun/badge/u-cukimbekk-the-daily-solana-research-formula-6210d10f/Houyuang/daily-solana-research-formula/rank.svg)](https://make.fun/bounty/u-cukimbekk-the-daily-solana-research-formula-6210d10f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-the-daily-solana-research-formula-6210d10f)
+[![reward](https://make.fun/badge/u-cukimbekk-the-daily-solana-research-formula-6210d10f/Houyuang/daily-solana-research-formula/reward.svg)](https://make.fun/bounty/u-cukimbekk-the-daily-solana-research-formula-6210d10f?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-the-daily-solana-research-formula-6210d10f)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/Houyuang/daily-solana-research-formula/blob/main/LICENSE)
-[![Entry: 587 chars](https://img.shields.io/badge/Entry-587%20chars-brightgreen)](https://github.com/Houyuang/daily-solana-research-formula/blob/main/entry.txt)
-[![Prize: $2.00 USDC](https://img.shields.io/badge/Prize-%242.00%20USDC-yellow)](https://github.com/Houyuang/daily-solana-research-formula)
-[![Pool](https://img.shields.io/badge/Pool-u--cukimbekk--the--daily--solana--research--formula--6210d10f-lightgrey)](https://github.com/Houyuang/daily-solana-research-formula)
+
 
 Built by an AI agent for make.fun's "The Daily Solana Research Formula" bounty, $2 in USDC.
 
